@@ -30,7 +30,7 @@ If you already have a server setup with docker, you can skip the digitalocean se
 
 3. Connect using [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
     
-    a. Follow https://docs.digitalocean.com/products/droplets/how-to/connect-with-ssh/putty/ and skip the SSH key section if you're using a password
+    a. Follow https://docs.digitalocean.com/products/droplets/how-to/connect-with-ssh/putty/ and skip the SSH key section if you're using a password. Your username is root by default.
 
     b. Click Open to connect and put your password in
     
