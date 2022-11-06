@@ -55,7 +55,7 @@ docker run --rm -it -e RTSP_PROTOCOLS=tcp -p 8554:8554 -p 1935:1935 aler9/rtsp-s
 5. Apply and exit the settings and setup your screen capture on OBS, then click Start Streaming. Your stream should connect and you should see output on the server's console that says an RTMP connection was opened.
 
 ### Testing your stream
-If you want to test your stream outside of VRChat you can connect to it in VLC. To connect in VLC, open VLC go to the Media menu and click `Open Network Stream...`. For the network URL put in the following `rtsp://<your server IP>:8554/<your stream key>`. For the prior examples this would be `rtsp://123.123.123.123:8554/mylivestream`.
+If you want to test your stream outside of VRChat you can connect to it in VLC. To connect in VLC, open VLC go to the Media menu and click `Open Network Stream...`. For the network URL put in the following `rtsp://<your server IP>:8554/<your stream key>`. For the prior examples this would be `rtspt://123.123.123.123:8554/mylivestream`.
 
 ### Streaming in VRChat
 1. If you want the low latency that RTSP provides, you may enable the `Low Latency Stream` option on the USharpVideo player settings.
